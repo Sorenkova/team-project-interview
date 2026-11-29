@@ -21,4 +21,6 @@ export interface Product {
   imageUrl?: string;
 }
 
-export type ProductLite = Omit<Product, 'rooms' | 'description'>;
+export interface ICartProduct extends Product {
+  quantity: number;
+}
