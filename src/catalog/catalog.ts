@@ -1,6 +1,6 @@
 import type { Product } from '../types.ts';
 
-type AddToCartHandler = (productId: string) => void;
+type AddToCartHandler = (product: Product) => void;
 
 export function renderCatalog(container: HTMLElement, products: Product[], onAddToCart: AddToCartHandler): void {
   container.replaceChildren();
@@ -55,7 +55,7 @@ function createCard(product: Product, onAddToCart: AddToCartHandler): HTMLElemen
   button.className = 'product-card__button';
   button.type = 'button';
   button.textContent = 'Add to cart';
-  button.addEventListener('click', () => onAddToCart(product.id));
+  button.addEventListener('click', () => onAddToCart(product));
   card.append(button);
 
   return card;

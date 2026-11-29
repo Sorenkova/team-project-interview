@@ -6,6 +6,7 @@ import { createNewElement } from './utils/createNewElement';
 import { renderCatalog } from './catalog/catalog.ts';
 import { products } from './data/products.ts';
 import { getPageName, type PageName } from './router.ts';
+import { addCurrentProduct } from './core/store/store.ts';
 import './style.css';
 
 function createPage(content: HTMLElement): HTMLElement {
@@ -16,8 +17,8 @@ function createPage(content: HTMLElement): HTMLElement {
 
 function createCatalogPage(): HTMLElement {
   const catalog = document.createElement('section');
-  renderCatalog(catalog, products, (productId) => {
-    console.log('Add to cart:', productId);
+  renderCatalog(catalog, products, (product) => {
+    addCurrentProduct(product);
   });
   return createPage(catalog);
 }

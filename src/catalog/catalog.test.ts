@@ -16,11 +16,11 @@ describe('renderCatalog', () => {
     expect(container.textContent).toContain('Nothing found');
   });
 
-  it('calls onAddToCart with the product id', () => {
+  it('calls onAddToCart with the product', () => {
     const container = document.createElement('div');
     const onAddToCart = vi.fn();
     renderCatalog(container, products, onAddToCart);
     container.querySelector<HTMLButtonElement>('.product-card__button')!.click();
-    expect(onAddToCart).toHaveBeenCalledWith(products[0].id);
+    expect(onAddToCart).toHaveBeenCalledWith(products[0]);
   });
 });
