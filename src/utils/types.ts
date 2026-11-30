@@ -9,6 +9,8 @@ export interface IPersonData {
   githubLink: string;
   githubName: string;
   imageUrl: string;
+  description: string;
+  tags: string[];
 }
 
 export interface ITotalPrice {

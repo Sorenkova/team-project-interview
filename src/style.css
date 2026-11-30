@@ -5,6 +5,7 @@
   --color-text-light: #f9f8f6;
   --color-hover: #616162;
   --color-text-error: #d93025;
+  --color-tag: #756a65;
 }
 
 @font-face {
@@ -72,6 +73,7 @@ html {
   font-size: 1.5rem;
   line-height: 2.2rem;
   letter-spacing: 0.5px;
+  color: var(--color-hover);
 }
 
 .catalog {

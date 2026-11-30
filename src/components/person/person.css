@@ -15,8 +15,8 @@
 }
 
 .wrapper-person-img {
-  width: 28rem;
-  height: 28rem;
+  width: 31rem;
+  height: 31rem;
   border-radius: 1.5rem;
   background-color: var(--color-main);
   display: flex;
@@ -40,4 +40,14 @@
 .link-person .icon {
   width: 2rem;
   height: 2rem;
+}
+
+.tag {
+  color: var(--color-tag);
+  margin-right: 2rem;
+  font-size: 1.3rem;
+}
+
+.tag:last-child {
+  margin-right: 0;
 }

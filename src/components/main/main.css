@@ -1,5 +1,5 @@
 #section-project .text {
-  max-width: 73rem;
+  max-width: 76rem;
 }
 
 #section-about {
@@ -21,4 +21,13 @@
 
 .heading-secondary {
   font-size: 2.3rem;
+}
+
+.text-about {
+  margin-bottom: 1.6rem;
+  font-size: 1.9rem;
+}
+
+.text-about:last-child {
+  margin-bottom: 0rem;
 }
