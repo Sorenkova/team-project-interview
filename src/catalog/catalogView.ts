@@ -16,7 +16,7 @@ import {
   type ActiveFilter,
 } from './filters.ts';
 
-type AddToCartHandler = (productId: string) => void;
+type AddToCartHandler = (product: Product) => void;
 
 const DESCRIPTION =
   'Lamps for every room: soft light, simple shapes and careful details. Find the one that fits your space and your mood.';
