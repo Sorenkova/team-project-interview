@@ -3,7 +3,7 @@ import { createFooter } from './components/footer/footer';
 import { createHeader } from './components/header/header';
 import { createMain } from './components/main/main';
 import { createNewElement } from './utils/createNewElement';
-import { renderCatalog } from './catalog/catalog.ts';
+import { createCatalogView } from './catalog/catalogView.ts';
 import { products } from './data/products.ts';
 import { getPageName, type PageName } from './router.ts';
 import { addCurrentProduct } from './core/store/store.ts';
@@ -16,11 +16,11 @@ function createPage(content: HTMLElement): HTMLElement {
 }
 
 function createCatalogPage(): HTMLElement {
-  const catalog = document.createElement('section');
-  renderCatalog(catalog, products, (product) => {
-    addCurrentProduct(product);
-  });
-  return createPage(catalog);
+  return createPage(
+    createCatalogView(products, (product) => {
+      addCurrentProduct(product);
+    })
+  );
 }
 
 const pages: Record<PageName, () => HTMLElement> = {
