@@ -8,6 +8,7 @@ export interface IPersonData {
   name: string;
   githubLink: string;
   githubName: string;
+  imageUrl: string;
 }
 
 export interface ITotalPrice {

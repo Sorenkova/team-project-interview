@@ -1,6 +1,6 @@
 import type { Product } from '../types.ts';
 
-const img = (file: string) => `${import.meta.env.BASE_URL}images/products/${file}`;
+export const img = (file: string) => `${import.meta.env.BASE_URL}images/products/${file}`;
 
 export const products: Product[] = [
   {

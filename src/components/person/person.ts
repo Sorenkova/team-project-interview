@@ -10,6 +10,9 @@ export function createPerson(person: IPersonData): HTMLDivElement {
   const wrapperPerson = createWrapper('wrapper-person');
   const wrapperDescription = createWrapper('wrapper-person-text');
   const wrapperImg = createWrapper('wrapper-person-img');
+  const personImage = document.createElement('img');
+  personImage.classList.add('person-img');
+  personImage.src = person.imageUrl;
 
   const personName = createNewElement('h2', ['heading', 'heading-secondary']);
   personName.textContent = person.name;
@@ -20,6 +23,7 @@ export function createPerson(person: IPersonData): HTMLDivElement {
   const link = createLink(person.githubLink, person.githubName, 'link-person');
   link.insertAdjacentHTML('beforeend', githubLogo);
 
+  wrapperImg.append(personImage);
   wrapperDescription.append(personName, descriptionPerson, link);
   wrapperPerson.append(wrapperImg, wrapperDescription);
 

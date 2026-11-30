@@ -1,3 +1,7 @@
+#section-project .text {
+  max-width: 73rem;
+}
+
 #section-about {
   background-color: var(--color-accent);
   margin-bottom: 0;
@@ -7,7 +11,7 @@
   padding: 10rem 0;
   display: flex;
   flex-direction: column;
-  gap: 8rem;
+  gap: 10rem;
 }
 
 .heading {
