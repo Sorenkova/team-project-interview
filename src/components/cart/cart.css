@@ -129,3 +129,16 @@
 .wrapper-sale {
   margin-top: 3rem;
 }
+
+.label.invalid .input {
+  position: relative;
+}
+
+.label.invalid::after {
+  content: 'This promo code is invalid or has expired.';
+  position: absolute;
+  display: block;
+  color: var(--color-text-error);
+  font-size: 1.3rem;
+  margin-top: 1rem;
+}

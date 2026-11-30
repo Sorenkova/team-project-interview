@@ -4,6 +4,7 @@
   --color-text-dark: #000005;
   --color-text-light: #f9f8f6;
   --color-hover: #616162;
+  --color-text-error: #d93025;
 }
 
 @font-face {

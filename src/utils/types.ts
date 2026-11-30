@@ -9,3 +9,9 @@ export interface IPersonData {
   githubLink: string;
   githubName: string;
 }
+
+export interface ITotalPrice {
+  subtotal: number;
+  discount: number;
+  total: number;
+}
